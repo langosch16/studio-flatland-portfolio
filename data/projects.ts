@@ -100,6 +100,27 @@ export const projects = [
     "clients": ["KSW Kammer der Steuerberater und Wirtschaftsprüfer"]
   },
   {
+    "slug": "ksw-leitfaden",
+    "featured": true,
+    "treatment": "split",
+    "forceChapter": "print",
+    "caseTitle": "KSW-Leitfaden",
+    "title": "KSW-Leitfaden Aufsichtsrat & Abschlussprüfer:in",
+    "url": "",
+    "categories": ["print", "graphics"],
+    "year": "2026",
+    "services": ["Key Visual", "Grafik & Layout", "Typografie"],
+    "excerpt": "Leitfaden der KSW zur Zusammenarbeit von Aufsichtsrat, Prüfungsausschuss und Prüfer:innen — Titelmotiv mit verflochtenen Linien und aufsteigendem Pfeil, dazu ein sechsseitiger Leporello, der die Inhalte als Fragen aufschlüsselt.",
+    "text": "",
+    "cover": "/projekte/ksw-leitfaden/01-cover.jpg",
+    "images": [
+      "/projekte/ksw-leitfaden/01-cover.jpg",
+      "/projekte/ksw-leitfaden/02-leporello-aussen.jpg",
+      "/projekte/ksw-leitfaden/03-leporello-innen.jpg"
+    ],
+    "clients": ["KSW Kammer der Steuerberater und Wirtschaftsprüfer"]
+  },
+  {
     "slug": "heuteraus-stories",
     "featured": true,
     "treatment": "fullbleed",
